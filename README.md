@@ -8,7 +8,7 @@ Projet d'entraînement algorithmique — Ada Tech School · Bloc 1 · S7
 npm install
 ```
 
-## Lancer les test
+## Lancer les tests
 
 Par chapitre (recommandé) :
 
