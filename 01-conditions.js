@@ -11,9 +11,9 @@
 export const estPositif = (n) => {
   // à compléter
   if (n >= 0){
-  console.log(true);
+  return (true);
   } else if (n < 0){
-    console.log (false);
+    return (false);
   }
   }
 
@@ -27,9 +27,9 @@ export const estPositif = (n) => {
 export const estPair = (n) => {
   // à compléter
   if (n / 2 === 0){
-    console.log(true);
+    return (true);
   } else {
-    console.log(false);
+    return (false);
   }
 }
 
@@ -43,9 +43,9 @@ export const estPair = (n) => {
 export const max = (a, b) => {
   // à compléter
   if (a < b){
-    console.log(b);
+    return (b);
   } else {
-    console.log(a);
+    return (a);
   }
 }
 
@@ -60,15 +60,15 @@ export const max = (a, b) => {
 export const mention = (note) => {
   // à compléter
     if (note < 10){
-      console.log("insiffisant");
+      return ("insiffisant");
     } else if (note >= 10){
-      console.log("passable");
+      return ("passable");
     }else if (note >= 12){
-      console.log("assez bien");
+      return("assez bien");
     }else if (note >= 14){
-      console.log("bien");
+      return("bien");
     }else if (note >= 16){
-      console.log("tres bien");
+      return ("tres bien");
     }
 }
 
@@ -83,12 +83,12 @@ export const mention = (note) => {
 export const fizzbuzz = (n) => {
   // à compléter
 if (n / 3 === 0){
-  console.log("fizz");
+  return ("fizz");
 }else if (n / 5 === 0){
-  console.log("buzz");
+  return ("buzz");
 }else if (n / 5 === 0 && n / 3 === 0){
-  console.log("fizzbuzz");
+  return ("fizzbuzz");
 }else {
-  console.log(n.toString);
+  return (n.toString);
 }
 }
