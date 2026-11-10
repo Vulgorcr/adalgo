@@ -10,7 +10,13 @@
  */
 export const estPositif = (n) => {
   // à compléter
-}
+  if (n >= 0){
+  console.log(true);
+  } else if (n < 0){
+    console.log (false);
+  }
+  }
+
 
 /**
  * Retourne true si n est pair.
@@ -20,6 +26,11 @@ export const estPositif = (n) => {
  */
 export const estPair = (n) => {
   // à compléter
+  if (n / 2 === 0){
+    console.log(true);
+  } else {
+    console.log(false);
+  }
 }
 
 /**
@@ -31,6 +42,11 @@ export const estPair = (n) => {
  */
 export const max = (a, b) => {
   // à compléter
+  if (a < b){
+    console.log(b);
+  } else {
+    console.log(a);
+  }
 }
 
 /**
@@ -43,6 +59,17 @@ export const max = (a, b) => {
  */
 export const mention = (note) => {
   // à compléter
+    if (note < 10){
+      console.log("insiffisant");
+    } else if (note >= 10){
+      console.log("passable");
+    }else if (note >= 12){
+      console.log("assez bien");
+    }else if (note >= 14){
+      console.log("bien");
+    }else if (note >= 16){
+      console.log("tres bien");
+    }
 }
 
 /**
@@ -55,4 +82,13 @@ export const mention = (note) => {
  */
 export const fizzbuzz = (n) => {
   // à compléter
+if (n / 3 === 0){
+  console.log("fizz");
+}else if (n / 5 === 0){
+  console.log("buzz");
+}else if (n / 5 === 0 && n / 3 === 0){
+  console.log("fizzbuzz");
+}else {
+  console.log(n.toString);
+}
 }
