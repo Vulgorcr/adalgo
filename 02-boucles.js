@@ -9,7 +9,16 @@
  */
 export const compterJusqua = (n) => {
   // à compléter
-}
+  let resultat = "";
+   for (let i = 1; i <= n; i++){
+    if (i === 1) {
+    resultat += i;
+    } else {
+    resultat += ", " + i;
+    } return resultat;
+    }
+    
+};
 
 /**
  * Affiche uniquement les nombres pairs de 1 à n dans la console.
@@ -19,7 +28,17 @@ export const compterJusqua = (n) => {
  */
 export const afficherPairs = (n) => {
   // à compléter
-}
+  let resultat = "";
+   for (let i = 1; i <= n; i++){
+    if (i / 2 === 0) {
+    if ( resultat === ""){
+    resultat += i;
+    } else {
+    resultat += ", " + i;
+    } return resultat;
+    }
+  }
+};
 
 /**
  * Retourne la somme de tous les entiers de 1 à n.
@@ -30,7 +49,8 @@ export const afficherPairs = (n) => {
  */
 export const somme = (n) => {
   // à compléter
-}
+  return (n*(n + 1)) / 2;
+};
 
 /**
  * Retourne le produit de tous les entiers de 1 à n (factorielle).
@@ -42,8 +62,11 @@ export const somme = (n) => {
  */
 export const produit = (n) => {
   // à compléter
-}
-
+ let resultat = 1; 
+    for (let i = 1; i <= n; i++) {
+        resultat *= i; 
+    } return resultat;
+};
 /**
  * Retourne le nombre d'entiers pairs entre 1 et n inclus.
  * Même pattern que somme, mais on compte au lieu d'additionner.
@@ -54,7 +77,12 @@ export const produit = (n) => {
  */
 export const compterPairs = (n) => {
   // à compléter
-}
+  let compteur = 0;
+    for (let i = 1; i <= n; i++) {
+        if (i % 2 === 0) { compteur++;
+        }
+    } return compteur;
+};
 
 /**
  * Retourne un tableau contenant les n premiers multiples de n.
@@ -66,7 +94,11 @@ export const compterPairs = (n) => {
  */
 export const table = (n) => {
   // à compléter
-}
+  const resultat = [];
+  for (let i = 1; i <= n; i++) {
+    resultat.push(n * i);
+  } return resultat;
+};
 
 /**
  * Retourne un tableau contenant tous les multiples de n inférieurs ou égaux à limite.
@@ -79,7 +111,12 @@ export const table = (n) => {
  */
 export const multiplesJusqua = (n, limite) => {
   // à compléter
-}
+    const resultat = [];
+  if (n <= 0) return resultat;
+  for (let i = n; i <= limite; i += n) {
+    resultat.push(i);
+  } return resultat;
+};
 
 /**
  * [FACULTATIF]
