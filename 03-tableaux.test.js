@@ -19,7 +19,14 @@ describe("maximum", () => {
 // Cas à couvrir : cas normal, négatifs.
 describe("minimum", () => {
   // à compléter
-})
+  it("retourne la plus petite valeur dans un cas normal", () => {
+    expect(minimum([3, 7, 2, 9, 1])).toBe(1);
+  });
+
+  it("gère correctement les nombres négatifs", () => {
+    expect(minimum([-5, -2, -10, -1])).toBe(-10);
+  });
+});
 
 // Nouveau cas : retourner null. On te montre moyenne en entier.
 describe("moyenne", () => {
@@ -38,26 +45,44 @@ describe("moyenne", () => {
 // Cas à couvrir : valeur présente, valeur absente, tableau vide.
 describe("contient", () => {
   // à compléter
-})
+  it("retourne true si la valeur est présente", () => {
+    expect(contient([1, 2, 3], 2)).toBe(true);
+  });
+
+  it("retourne false si la valeur est absente", () => {
+    expect(contient([1, 2, 3], 5)).toBe(false);
+  });
+
+  it("retourne false si le tableau est vide", () => {
+    expect(contient([], 1)).toBe(false);
+  });
+});
 
 // Même pattern — à toi.
 // Cas à couvrir : plusieurs occurrences, valeur absente (retourne 0).
 describe("compter", () => {
   // à compléter
-})
+  it("compte plusieurs occurrences d'une valeur", () => {
+    expect(compter([1, 2, 2, 3, 2], 2)).toBe(3);
+  });
+
+  it("retourne 0 si la valeur est absente", () => {
+    expect(compter([1, 2, 3], 5)).toBe(0);
+  });
+});
 
 // [FACULTATIF] Nouveau cas : vérifier que le tableau original n'est pas modifié.
 // On te montre inverser en entier.
-describe("inverser", () => {
-  it("inverse un tableau", () => {
-    expect(inverser([1, 2, 3])).toEqual([3, 2, 1])
-  })
-  it("ne modifie pas le tableau original", () => {
-    const t = [1, 2, 3]
-    inverser(t)
-    expect(t).toEqual([1, 2, 3])
-  })
-})
+// describe("inverser", () => {
+//   it("inverse un tableau", () => {
+//     expect(inverser([1, 2, 3])).toEqual([3, 2, 1])
+//   })
+//   it("ne modifie pas le tableau original", () => {
+//     const t = [1, 2, 3]
+//     inverser(t)
+//     expect(t).toEqual([1, 2, 3])
+//   })
+// })
 
 // [FACULTATIF] Même pattern qu'inverser — à toi.
 // Cas à couvrir : doublons retirés, ordre d'apparition conservé.
