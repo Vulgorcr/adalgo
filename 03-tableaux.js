@@ -10,7 +10,14 @@
  */
 export const maximum = (tableau) => {
   // à compléter
-}
+   if (tableau.length === 0) return undefined;
+  let max = tableau[0];
+  for (let i = 1; i < tableau.length; i++) {
+    if (tableau[i] > max) {
+      max = tableau[i];
+    }
+  } return max;
+};
 
 /**
  * Retourne la plus petite valeur d'un tableau de nombres. Sans Math.min().
@@ -20,7 +27,14 @@ export const maximum = (tableau) => {
  */
 export const minimum = (tableau) => {
   // à compléter
-}
+  if (tableau.length === 0) return undefined;
+  let min = tableau[0];
+  for (let i = 1; i < tableau.length; i++) {
+    if (tableau[i] < min) {
+      min = tableau[i];
+    }
+  } return min;
+};
 
 /**
  * Retourne la moyenne des valeurs. Retourne null si le tableau est vide.
@@ -30,7 +44,13 @@ export const minimum = (tableau) => {
  */
 export const moyenne = (tableau) => {
   // à compléter
-}
+  if (tableau.length === 0) return null;
+  let somme = 0;
+  for (let i = 0; i < tableau.length; i++) {
+    somme += tableau[i];
+  } return somme / tableau.length;
+};
+
 
 /**
  * Retourne true si la valeur est présente dans le tableau, false sinon.
@@ -42,7 +62,12 @@ export const moyenne = (tableau) => {
  */
 export const contient = (tableau, valeur) => {
   // à compléter
-}
+  for (let i = 0; i < tableau.length; i++) {
+    if (tableau[i] === valeur) {
+      return true;
+    }
+  } return false;
+};
 
 /**
  * Retourne le nombre de fois que la valeur apparaît dans le tableau.
@@ -53,7 +78,13 @@ export const contient = (tableau, valeur) => {
  */
 export const compter = (tableau, valeur) => {
   // à compléter
-}
+  let compteur = 0;
+  for (let i = 0; i < tableau.length; i++) {
+    if (tableau[i] === valeur) {
+      compteur++;
+    }
+  } return compteur;
+};
 
 /**
  * [FACULTATIF]
