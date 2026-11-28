@@ -1,3 +1,4 @@
+
 // Chapitre 05 — Objets
 // Notions : accès aux propriétés, tableaux d'objets, filtrage, regroupement
 // Exos 1 à 3 obligatoires — Exos 4 à 7 facultatifs
@@ -9,7 +10,7 @@
  * @example fullName({ prenom: "Ada", nom: "Lovelace" }) → "Ada Lovelace"
  */
 export const fullName = (personne) => {
-  // à compléter
+  return `${personne.prenom} ${personne.nom}`;
 }
 
 /**
@@ -21,7 +22,7 @@ export const fullName = (personne) => {
  *          → [{ nom: "Ada", age: 28 }]
  */
 export const filtrerParAge = (personnes, ageMin) => {
-  // à compléter
+  return personnes.filter(personne => personne.age >= ageMin);
 }
 
 /**
@@ -32,8 +33,9 @@ export const filtrerParAge = (personnes, ageMin) => {
  *          → [{ nom: "Hopper" }, { nom: "Lovelace" }, { nom: "Turing" }]
  */
 export const trierParNom = (personnes) => {
-  // à compléter
+  return [...personnes].sort((a, b) => a.nom.localeCompare(b.nom));
 }
+
 
 /**
  * [FACULTATIF]
