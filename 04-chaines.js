@@ -9,7 +9,7 @@
  * @example inverserChaine("bonjour") → "ruojnob"
  */
 export const inverserChaine = (chaine) => {
-  // à compléter
+  return chaine.split("").reverse().join("");
 }
 
 /**
@@ -19,7 +19,7 @@ export const inverserChaine = (chaine) => {
  * @example estPalindrome("kayak") → true / estPalindrome("bonjour") → false
  */
 export const estPalindrome = (chaine) => {
-  // à compléter
+  return chaine === chaine.split("").reverse().join("");
 }
 
 /**
@@ -29,7 +29,11 @@ export const estPalindrome = (chaine) => {
  * @example compterVoyelles("bonjour") → 3
  */
 export const compterVoyelles = (chaine) => {
-  // à compléter
+  return chaine
+    .toLowerCase()
+    .split("")
+    .filter(caractere => "aeiouy".includes(caractere))
+    .length;
 }
 
 /**
