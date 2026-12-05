@@ -14,6 +14,7 @@
  */
 export const tousLesPrenoms = (personnes) => {
   // à compléter
+  return personnes.flatMap((personne) => personne.prenoms);
 }
 
 /**
@@ -28,6 +29,10 @@ export const tousLesPrenoms = (personnes) => {
  */
 export const totalPoints = (etudiantes) => {
   // à compléter
+  return etudiantes.map((etudiante) => ({
+    nom: etudiante.nom,
+    total: etudiante.notes.reduce((somme, note) => somme + note, 0)
+  }));
 }
 
 /**
@@ -43,6 +48,9 @@ export const totalPoints = (etudiantes) => {
  */
 export const aMaitriseCompetence = (etudiantes, competence) => {
   // à compléter
+  return etudiantes
+    .filter((etudiante) => etudiante.competences.includes(competence))
+    .map((etudiante) => etudiante.nom);
 }
 
 /**
